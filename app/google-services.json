@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "606119460473",
+    "project_id": "satyam12345",
+    "storage_bucket": "satyam12345.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:606119460473:android:533eeefb3cc3439a131ea8",
+        "android_client_info": {
+          "package_name": "com.example.chatwithfavorite"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDQkpksusRWe11VI8gS5MOXbJQNuGlc0uU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/primaryColor"
+    tools:context=".ui.chat.ChatFragment">
+
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:background="@color/white"
+        android:gravity="center_vertical"
+        android:orientation="horizontal"
+        android:layout_height="55dp">
+
+        <ImageView
+            android:id="@+id/btnBack"
+            android:layout_width="40dp"
+            android:src="@drawable/backimage"
+            android:padding="4dp"
+            android:layout_marginStart="12dp"
+            android:layout_height="40dp"/>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:text="Chat"
+            android:textSize="24dp"
+            android:textColor="@color/black"
+            android:fontFamily="sans-serif-medium"
+            android:layout_height="wrap_content"/>
+
+
+    </LinearLayout>
+
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_alignParentBottom="true"
+        android:layout_marginBottom="12dp"
+        android:layout_marginStart="8dp"
+        android:weightSum="2"
+        android:layout_marginEnd="8dp"
+        android:background="@drawable/edt_bg"
+        android:layout_height="60dp">
+
+
+        <EditText
+            android:id="@+id/messageEdt"
+            android:layout_width="0dp"
+            android:layout_weight="1.9"
+            android:layout_height="52dp"
+            android:hint="Type your message"
+            android:layout_gravity="center_vertical"
+            android:paddingStart="12dp"
+            android:textColorHint="@color/white"
+            android:textColor="@color/white"
+            android:textSize="15dp"
+            android:inputType="textEmailAddress"
+            android:background="@null"
+            />
+
+        <ImageView
+            android:id="@+id/sendButton"
+            android:layout_width="30dp"
+            android:layout_gravity="center_vertical"
+            android:src="@drawable/send"
+            app:tint="@color/white"
+            android:layout_height="30dp"/>
+
+    </LinearLayout>
+
+</RelativeLayout>

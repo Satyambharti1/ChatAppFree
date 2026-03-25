@@ -1,0 +1,470 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&family=Noto+Sans+Bengali:wght@100..900&display=swap"
+        rel="stylesheet">
+    <title>FAQ</title>
+    <style>
+        li {
+            font-family: 'Montserrat';
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+        }
+
+        .tcpart {
+            padding: 0 0px;
+            margin-top: 64px;
+        }
+
+        h1.topheader {
+            font-size: 20px;
+            background: #ffffff;
+            padding: 20px 10px;
+            margin: 0;
+            text-align: center;
+            font-family: 'Montserrat';
+            /* use project primary color */
+            color: #006CB5;
+            position: fixed;
+            width: 100%;
+            height: 64px;
+        }
+
+        h3 {
+            font-size: 16px;
+            padding: 16px 0 16px 16px;
+        }
+
+        h2,
+        h3,
+        p {
+            font-family: 'Montserrat';
+            padding: 16px 0 16px 16px;
+            line-height: 1.3;
+        }
+
+        .progress-container {
+            width: 100%;
+            height: 5px;
+            background: #ccc;
+            position: fixed;
+            top: 64px;
+        }
+
+        .progress-bar {
+            height: 5px;
+            background: #006CB5;
+            /* use project primary color */
+            width: 0%;
+
+        }
+
+        button.accordion {
+            background-color: #fff;
+            color: #2b2b2b;
+            cursor: pointer;
+            padding: 18px;
+            width: 100%;
+            border: 1px solid #00000012;
+            text-align: left;
+            outline: none;
+            font-size: 15px;
+            transition: 0.4s;
+            font-family: 'Montserrat';
+            font-weight: 400;
+            border-bottom: none;
+        }
+
+        button.accordion.active,
+        button.accordion:hover {
+            background-color: #FF671F;
+            color: #fff;
+            content: "\25b2";
+        }
+
+        .accordion:after {
+            content: '\25bc';
+            color: rgb(255 255 255);
+            font-weight: 400;
+            float: right;
+            margin-left: 5px;
+            font-family: 'Montserrat';
+        }
+
+        .accordion.active:after {
+            content: "\25b2";
+            color: rgb(255, 255, 255);
+        }
+
+        .panel {
+            padding: 1px 18px 0px 18px;
+            background-color: #f3f3f3;
+            max-height: 0;
+            color: black;
+            overflow: hidden;
+            transition: max-height 0.2s ease-out;
+        }
+
+        .faq {
+            background-color: #ffffff;
+        }
+
+        .boxpading {
+            padding: 0 150px 0 150px;
+        }
+
+        .gaptoall {
+            padding: 10px 0 10px 0;
+        }
+
+        .title {
+            font-size: 70px;
+            margin: 0;
+            padding: 160px 0px 8px 80px;
+            color: #fff;
+            font-family: 'Montserrat';
+        }
+
+        .headingtag {
+            font-size: 30px;
+            margin: 0;
+            padding: 5px 0 25px 80px;
+            color: #fff;
+            font-family: 'Montserrat';
+        }
+
+        .faqmsp {
+            color: #040a2d;
+            padding: 15px 0;
+            text-align: center;
+            font-size: 20px;
+            font-weight: 600;
+            font-family: 'Montserrat';
+        }
+
+        .erflp {
+            font-size: 20px;
+            font-family: 'Montserrat';
+            text-align: center;
+            padding: 18px 0;
+        }
+    </style>
+</head>
+
+<body>
+    <div>
+        <!-- Paste your t and c here-->
+        <div class="container">
+            <div class="row">
+                <div class="col-md-12">
+                    <!----------QA-01--------->
+                    <button class="accordion">1. WHAT IS THE BLUM CLUB LOYALTY PROGRAM?</button>
+                    <div class="panel">
+                        <p class="gaptoall">Blum Club Loyalty Program is a Loyalty Program from <b>Blum India Pvt.
+                                Ltd.</b> where Influencers (Contractors and Technicians) can earn points against
+                            purchases of Blum furniture fittings and redeem their points against attractive rewards.</p>
+                    </div>
+
+                    <!----------QA-02--------->
+                    <button class="accordion">2. WHO CAN JOIN THE BLUM CLUB LOYALTY PROGRAM?</button>
+                    <div class="panel">
+                        <p class="gaptoall">Only Influencers who are above 18 years old and a resident of India,
+                            purchasing Blum furniture fittings either directly or from authorized Blum India
+                            distributors/dealers.</p>
+                    </div>
+
+                    <!----------QA-03--------->
+                    <button class="accordion">3. HOW TO REGISTER IN THE BLUM CLUB LOYALTY PROGRAM?</button>
+                    <div class="panel">
+                        <p class="gaptoall">Registration can be done by downloading the Blum Club App from the Google
+                            Play Store or the iOS App Store. Log in via OTP and follow in the steps to fill in mandatory
+                            details (mobile number, name, age, address, PAN card, GST number, etc.) to complete
+                            registration.<br />It is recommended to register by contacting the Blum India Sales Team in
+                            your area and sharing all registration details for faster verification & entry into the
+                            program.<br />Call us on HELPLINE (option “Click to give a missed call”) for more details.
+                        </p>
+                    </div>
+
+                    <!----------QA-04--------->
+                    <button class="accordion">4. IS THERE ANY ENROLMENT FEES?</button>
+                    <div class="panel">
+                        <p class="gaptoall">No enrolment fee is required to join the Blum Club Loyalty Program.</p>
+                    </div>
+
+                    <!----------QA-05--------->
+                    <button class="accordion">5. WHAT DOCUMENTS ARE REQUIRED TO GET ENROLED?</button>
+                    <div class="panel">
+                        <p class="gaptoall">Apart from personal details, PAN card and Aadhar card is mandatory.</p>
+                    </div>
+
+                    <!----------QA-06--------->
+                    <button class="accordion">6. HOW TO LOG IN TO THE BLUM CLUB APP?</button>
+                    <div class="panel">
+                        <p class="gaptoall">Customers can log in using their registered mobile numbers. After that an
+                            OTP will be sent for verification. Once the OTP is entered, the Blum Club App Membership
+                            account will be activated after KYC verification procedure.</p>
+                    </div>
+
+                    <!----------QA-07--------->
+                    <button class="accordion">7. WHAT AM I AGREEING TO BY JOINING THE BLUM CLUB LOYALTY
+                        PROGRAM?</button>
+                    <div class="panel">
+                        <p class="gaptoall">By joining the Blum Club Loyalty Program, you agree that you have read,
+                            understood, and agreed to be bound by the Blum Club Loyalty Program Terms and Conditions, as
+                            well as any changes or modifications we may make to the Blum Club Loyalty Program terms and
+                            conditions.</p>
+                    </div>
+
+                    <!----------QA-08--------->
+                    <button class="accordion">8. HOW WILL YOU USE THE INFORMATION I PROVIDE THROUGH THE BLUM CLUB
+                        LOYALTY PROGRAM?</button>
+                    <div class="panel">
+                        <p class="gaptoall">The personal information collected in connection with the Blum Club Loyalty
+                            Program is subject to our Privacy Policy, as stated under the Terms & Conditions.</p>
+                    </div>
+
+                    <!----------QA-09--------->
+                    <button class="accordion">9. HOW DOES THE BLUM CLUB LOYALTY PROGRAM WORK?</button>
+                    <div class="panel">
+                        <p class="gaptoall">The customer must enroll for the Blum Club Loyalty program as mentioned
+                            above.<br />Scan the QR code on each product using the SCAN option in the Blum Club App.
+                            Based on the product, accumulate points. Premium purchases will earn more points per
+                            scan.<br />Track performance on the Blum Club App and plan to receive additional bonus
+                            points upon crossing milestone point slabs.<br />Redeem points for attractive gift items,
+                            vouchers, or even bank transfers.<br />Set your dream gift and plan your orders accordingly
+                            in consultation with the Blum India Sales Team.</p>
+                    </div>
+
+                    <!----------QA-10--------->
+                    <button class="accordion">10. I SCANNED A CROSS MARKED STICKER AND DID NOT RECEIVE POINTS?</button>
+                    <div class="panel">
+                        <p class="gaptoall">Please contact the Helpline using the HELPLINE option on the Blum Club App.
+                        </p>
+                    </div>
+
+                    <!----------QA-11--------->
+                    <button class="accordion">11. HOW DO I EARN POINTS?</button>
+                    <div class="panel">
+                        <p class="gaptoall">You can earn points by scanning the QR code placed on the product purchased
+                            from authorized distributors/dealers. You will receive variable points depending on the
+                            product. For premium product, earn higher points.</p>
+                    </div>
+
+                    <!----------QA-12--------->
+                    <button class="accordion">12. HOW DO I REDEEM POINTS FOR REWARDS?</button>
+                    <div class="panel">
+                        <p class="gaptoall">Open the Blum Club App and click on Redeem Now option.<br />Choose from
+                            gifts, vouchers or bank transfer.<br />Gifts will be delivered to your registered address
+                            only, (as provided during registration) within 30 days. For any issues, you can contact the
+                            Helpline Number: <a href="tel:+91 8068172160">+91 8068172160</a>
+ </p>
+                    </div>
+
+                    <!----------QA-13--------->
+                    <button class="accordion">13. IS THERE ANY DEDUCTION IN MY POINTS DURING REDEMPTION?</button>
+                    <div class="panel">
+                        <p class="gaptoall">Yes, as per the TDS 194R rule, if you have provided the PAN Card, 10% shall
+                            be deducted from the points earned on payouts exceeding ₹20,000 in a fiscal year.</p>
+                    </div>
+                    <!----------QA-14--------->
+                    <button class="accordion">14. WHAT IF I FIND THAT QR CODE IS ALREADY USED OR SCANNED?</button>
+                    <div class="panel">
+                        <p class="gaptoall">You can contact the Helpline by submitting the query via the “Raise the
+                            query” option or give a missed call on the number <a href="tel:+91 8068172160">+91 8068172160</a>
+  and receive a callback.
+                            Working hours: Mon–Sat, 9:30 am to 6:00 pm.</p>
+                    </div>
+                    <!----------QA-15--------->
+                    <button class="accordion">15. WHAT IF MY POINTS ARE NOT SHOWING IN MY ACCOUNT?</button>
+                    <div class="panel">
+                        <p class="gaptoall">If you have concerns that a purchase or other action was not properly
+                            applied to your member account, you should contact us on the Helpline.</p>
+                    </div>
+
+                    <!----------QA-16--------->
+                    <button class="accordion">16. DOES MEMBERSHIP EVER EXPIRE?</button>
+                    <div class="panel">
+                        <p class="gaptoall">Blum Club Loyalty Program membership will remain active as long as the Blum
+                            Club Loyalty program runs or until the customer resigns from the Blum Club Loyalty program,
+                            or the company cancels the customer’s membership.</p>
+                    </div>
+
+                    <!----------QA-17--------->
+                    <button class="accordion">17. CAN I BUY THE PRODUCTS FROM ANYWHERE?</button>
+                    <div class="panel">
+                        <p class="gaptoall">Yes, you can purchase the products from authorized distributors, dealers or
+                            other sellers in India.</p>
+                    </div>
+
+                    <!----------QA-18--------->
+                    <button class="accordion">18. HOW TO CHANGE MY REGISTERED MOBILE NUMBER?</button>
+                    <div class="panel">
+                        <p class="gaptoall">You can contact the Helpline and submit your query.</p>
+                    </div>
+
+                    <!----------QA-19--------->
+                    <button class="accordion">19. I WOULD LIKE TO UNDERSTAND THE POINTS EARNING CALCULATION?</button>
+                    <div class="panel">
+                        <p class="gaptoall">You can check the “Point Earning Structure” menu on the App or contact the
+                            Blum India Sales Representative in your area for assistance in understanding how the
+                            earnings are calculated.</p>
+                    </div>
+
+                    <!----------QA-20--------->
+                    <button class="accordion">20. CAN MY MEMBERSHIP BE REVOKED?</button>
+                    <div class="panel">
+                        <p class="gaptoall">Your membership may be revoked by the Company at its sole discretion at any
+                            time.<br />Any abuse of the Blum Club Loyalty program, failure to follow any of these terms,
+                            misrepresentation, or conduct detrimental to the interests of BLUM Products - it may result
+                            in the revocation of your membership and make you ineligible for further participation in
+                            the Program.</p>
+                    </div>
+
+                    <!----------QA-21--------->
+                    <button class="accordion">21. WHAT HAPPENS TO MY POINTS IF MY MEMBERSHIP IS REVOKED?</button>
+                    <div class="panel">
+                        <p class="gaptoall">If your membership is revoked, any points or rewards will automatically
+                            expire, and your access to the Blum Club Loyalty Program and its features will automatically
+                            terminate.</p>
+                    </div>
+
+                    <!----------QA-22--------->
+                    <button class="accordion">22. CAN THE BLUM CLUB LOYALTY PROGRAM BE MODIFIED OR TERMINATED?</button>
+                    <div class="panel">
+                        <p class="gaptoall">Yes. The Company may cancel, amend, modify, restrict, and/or terminate the
+                            Blum Club Loyalty Program, in terms, or any aspect or features of the Blum Club Loyalty
+                            program, at any time, without prior notice— even if such changes may affect points already
+                            earned, the value of rewards, or the ability to redeem rewards.</p>
+                    </div>
+
+                    <!----------QA-23--------->
+                    <button class="accordion">23. HOW DO I TERMINATE/CANCEL MY BLUM CLUB LOYALTY PROGRAM
+                        MEMBERSHIP?</button>
+                    <div class="panel">
+                        <p class="gaptoall">If you no longer want to be part of the Blum Club Loyalty Program, you can
+                            cancel your membership at any time by contacting the Helpline number.</p>
+                    </div>
+
+                    <!----------QA-24--------->
+                    <button class="accordion">24. WHAT HAPPENS TO MY POINTS IF I TERMINATE/CANCEL MY BLUM CLUB LOYALTY
+                        PROGRAM MEMBERSHIP?</button>
+                    <div class="panel">
+                        <p class="gaptoall">You can redeem your points accumulated up until that time, subject to
+                            adherence to statutory requirements.</p>
+                    </div>
+
+                    <!----------QA-25--------->
+                    <button class="accordion">25. CAN I GET CASH INSTEAD OF GIFTS?</button>
+                    <div class="panel">
+                        <p class="gaptoall">The Blum Club Loyalty Program allows you to redeem via bank transfer only;
+                            no physical cash is provided.
+                        </p>
+                    </div>
+
+                    <!----------QA-26--------->
+                    <button class="accordion">26. CAN I TRANSFER MY POINTS TO ANOTHER INFLUENCER?</button>
+                    <div class="panel">
+                        <p class="gaptoall">Earned points are non-transferable.
+                        </p>
+                    </div>
+
+                    <!----------QA-27--------->
+                    <button class="accordion">27. HOW DO I CHANGE MY REGISTERED MOBILE NO?</button>
+                    <div class="panel">
+                        <p class="gaptoall">To change your registered Mobile number, contact the Helpline.</p>
+                    </div>
+
+                    <!----------QA-28--------->
+                    <button class="accordion">28. HOW CAN I KNOW MY CURRENT POINT STATUS?</button>
+                    <div class="panel">
+                        <p class="gaptoall">You can check your points in the “My Earnings” tab on your Blum Club App or
+                            call the Helpline number.</p>
+                    </div>
+
+                    <!----------QA-29--------->
+                    <button class="accordion">29. WHAT HAPPENS IF I FIND GIFTS TO BE INCORRECTLY REDEEMED OR FAULTY, OR
+                        I HAVE QUERIES?</button>
+                    <div class="panel">
+                        <p class="gaptoall">You can contact the Helpline or raise a query.</p>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+
+
+</body>
+<script>
+    var acc = document.getElementsByClassName("accordion");
+    var i;
+
+    var firstAccordion = acc[0];
+    var firstPanel = firstAccordion.nextElementSibling;
+    firstAccordion.classList.add("active");
+    firstPanel.style.maxHeight = firstPanel.scrollHeight + "px";
+
+    for (i = 0; i < acc.length; i++) {
+        acc[i].onclick = function () {
+
+            var isActive = this.classList.contains("active");
+
+            var allAccordions = document.getElementsByClassName("accordion");
+            for (j = 0; j < allAccordions.length; j++) {
+                allAccordions[j].classList.remove("active");
+
+                var panel = allAccordions[j].nextElementSibling;
+                var maxHeightValue = getStyle(panel, "maxHeight");
+
+                if (maxHeightValue !== "0px") {
+                    panel.style.maxHeight = null;
+                }
+            }
+
+            isActive ? this.classList.remove("active") : this.classList.add("active");
+
+            var panel = this.nextElementSibling;
+            var maxHeightValue = getStyle(panel, "maxHeight");
+
+            if (maxHeightValue !== "0px") {
+                panel.style.maxHeight = null;
+            } else {
+                panel.style.maxHeight = panel.scrollHeight + "px";
+            }
+        };
+    }
+
+    function getStyle(el, styleProp) {
+        var value, defaultView = (el.ownerDocument || document).defaultView;
+        if (defaultView && defaultView.getComputedStyle) {
+            styleProp = styleProp.replace(/([A-Z])/g, "-$1").toLowerCase();
+            return defaultView.getComputedStyle(el, null).getPropertyValue(styleProp);
+        } else if (el.currentStyle) {
+            styleProp = styleProp.replace(/\-(\w)/g, function (str, letter) {
+                return letter.toUpperCase();
+            });
+            value = el.currentStyle[styleProp];
+            if (/^\d+(em|pt|%|ex)?$/i.test(value)) {
+                return (function (value) {
+                    var oldLeft = el.style.left, oldRsLeft = el.runtimeStyle.left;
+                    el.runtimeStyle.left = el.currentStyle.left;
+                    el.style.left = value || 0;
+                    value = el.style.pixelLeft + "px";
+                    el.style.left = oldLeft;
+                    el.runtimeStyle.left = oldRsLeft;
+                    return value;
+                })(value);
+            }
+            return value;
+        }
+    }
+</script>
+
+</html>
